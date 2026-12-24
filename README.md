@@ -7,7 +7,7 @@ Kirby plugin : Display help info field conditioned by a unique toggle button
  
  
 ## À propos
-Mes clients ne passent pas forcément leur vie sur [kirby](https://www.servovalve.org/codesign_svg/), et parfois, un petit rappel de l'utilisation des différents éléments composant le panel pour la mise à jour de leur site n'est pas de trop.
+Mes clients ne passent pas forcément leur vie sur [kirby](https://getkirby.com), et parfois, un petit rappel de l'utilisation des différents éléments composant le panel pour la mise à jour de leur site n'est pas de trop.
 
 Plutôt que surcharger visuellement l'interface avec de nombreux champ d'informations (type: info) toujours visibles à l'écran , un nouveau champ est proposé (type: helpinfo), visible ou non selon une activation aisément accessible.
 
