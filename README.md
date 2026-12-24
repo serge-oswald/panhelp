@@ -1,10 +1,9 @@
 # panhelp
 Kirby plugin : Display help info field conditioned by a unique toggle button
 
+![servovalve website](https://www.servovalve.org/nova/img/svglines-header.svg)
 
 ****
- 
- 
  
 ## À propos
 Mes clients ne passent pas forcément leur vie sur [kirby](https://getkirby.com), et parfois, un petit rappel de l'utilisation des différents éléments composant le panel pour la mise à jour de leur site n'est pas de trop.
@@ -54,4 +53,4 @@ If the option is `whenhelp: false`
 
 
 
-![servovalve website](https://www.servovalve.org/nova/img/svglines-header.svg)
+
