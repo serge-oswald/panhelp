@@ -1,5 +1,5 @@
 # panhelp
-Kirby plugin : Display help info field conditioned by a unique toggle button
+Kirby plugin : Show or hide help fields in the Panel with a single toggle button
 
 ![servovalve website](https://www.servovalve.org/nova/img/svglines-header.svg)
 
